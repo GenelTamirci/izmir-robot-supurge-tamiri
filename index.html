@@ -5,76 +5,521 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>İzmir Robot Süpürge Tamiri | Genel Tamirci</title>
+<title>İzmir Robot Süpürge Tamiri ve Bakımı | Genel Tamirci</title>
 
-<meta name="description" content="İzmir robot süpürge tamiri, bakım ve arıza tespiti. Robot süpürgelerde şarj, batarya, tekerlek, fırça ve çalışma sorunları için Genel Tamirci.">
+<meta name="description" content="İzmir robot süpürge tamiri, bakım ve arıza tespiti. Roborock, Xiaomi, Dreame, Eufy ve Viomi robot süpürgeler için Genel Tamirci.">
 
 <meta name="robots" content="index, follow">
+<meta name="keywords" content="İzmir robot süpürge tamiri, robot süpürge tamircisi, robot süpürge bakım, robot süpürge arıza tespiti">
+<meta name="author" content="Genel Tamirci">
 
-<meta name="keywords" content="İzmir robot süpürge tamiri, robot süpürge bakım, robot süpürge arıza tespiti, İzmir süpürge tamircisi">
+<meta property="og:title" content="İzmir Robot Süpürge Tamiri | Genel Tamirci">
+<meta property="og:description" content="Robot süpürge arıza tespiti, bakım ve tamir hakkında bilgi alın.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
 
+<meta name="theme-color" content="#10243a">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f3f7fb;
+    color: #263445;
+    line-height: 1.8;
+}
+
+a {
+    text-decoration: none;
+}
+
+.hero {
+    background: linear-gradient(135deg, #10243a, #176b87);
+    color: white;
+    text-align: center;
+    padding: 65px 20px 55px;
+}
+
+.hero .logo {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.hero h1 {
+    font-size: clamp(27px, 5vw, 43px);
+    line-height: 1.3;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 17px;
+    color: #e0f4ff;
+}
+
+.hero .tag {
+    display: inline-block;
+    margin-top: 22px;
+    background: #ffffff20;
+    border: 1px solid #ffffff55;
+    border-radius: 30px;
+    padding: 8px 18px;
+    font-size: 14px;
+}
+
+.container {
+    width: 92%;
+    max-width: 1050px;
+    margin: 35px auto;
+}
+
+.content-box {
+    background: white;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 18px;
+    box-shadow: 0 5px 22px rgba(20,50,80,0.06);
+}
+
+h2 {
+    color: #125b78;
+    font-size: 25px;
+    margin-bottom: 18px;
+    line-height: 1.4;
+}
+
+h3 {
+    color: #176b87;
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+p {
+    margin-bottom: 15px;
+}
+
+.main-photo {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 15px;
+    margin-top: 22px;
+}
+
+.photo-caption {
+    background: #edf6fa;
+    color: #466477;
+    text-align: center;
+    padding: 12px;
+    font-size: 13px;
+    border-radius: 0 0 12px 12px;
+    margin-top: -5px;
+}
+
+.warning {
+    background: #fff8e9;
+    border-left: 5px solid #f0ae38;
+    padding: 18px;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.item {
+    background: #f3f8fb;
+    border: 1px solid #e3edf3;
+    padding: 18px;
+    border-radius: 13px;
+    transition: 0.25s;
+}
+
+.item:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 7px 18px #173d5515;
+}
+
+.item span {
+    font-size: 27px;
+    display: block;
+    margin-bottom: 7px;
+}
+
+.item p {
+    font-size: 14px;
+    margin-bottom: 0;
+}
+
+.brand-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.brand-list span {
+    background: #e8f5fa;
+    color: #145b78;
+    padding: 9px 16px;
+    border-radius: 25px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.region {
+    background: #edf7f2;
+    border-radius: 12px;
+    padding: 20px;
+    color: #315f4c;
+}
+
+.contact {
+    background: linear-gradient(135deg, #10243a, #176b87);
+    color: white;
+    text-align: center;
+}
+
+.contact h2 {
+    color: white;
+}
+
+.contact p {
+    color: #e0f4ff;
+}
+
+.social-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 22px;
+}
+
+.social-links a {
+    display: inline-block;
+    background: white;
+    color: #145b78;
+    padding: 12px 19px;
+    border-radius: 30px;
+    font-weight: bold;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.social-links a:hover {
+    background: #d9f2ff;
+    transform: translateY(-3px);
+}
+
+footer {
+    background: #0b1928;
+    color: #c5d2df;
+    text-align: center;
+    padding: 28px 15px;
+    font-size: 13px;
+}
+
+footer strong {
+    color: white;
+}
+
+@media (max-width: 600px) {
+    .hero {
+        padding: 45px 16px;
+    }
+
+    .hero .logo {
+        font-size: 40px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .container {
+        width: 94%;
+        margin: 20px auto;
+    }
+
+    .content-box {
+        padding: 21px 17px;
+        border-radius: 14px;
+    }
+
+    h2 {
+        font-size: 21px;
+    }
+
+    .grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+
+    .item {
+        padding: 13px;
+    }
+
+    .item p {
+        font-size: 13px;
+    }
+
+    .social-links {
+        flex-direction: column;
+    }
+
+    .social-links a {
+        width: 100%;
+    }
+}
+</style>
 </head>
 
 <body>
 
-<header>
-<h1>İzmir Robot Süpürge Tamiri ve Bakımı</h1>
-<p><strong>Genel Tamirci – İzmir Küçük Ev Aletleri Tamiri</strong></p>
+<header class="hero">
+    <div class="logo">🤖</div>
+
+    <h1>İzmir Robot Süpürge Tamiri ve Bakımı</h1>
+
+    <p><strong>Genel Tamirci</strong></p>
+    <p>İzmir Küçük Ev Aletleri Tamiri ve Bakımı</p>
+
+    <div class="tag">
+        🔧 Arıza Tespiti • Bakım • Tamir
+    </div>
 </header>
 
-<main>
+<main class="container">
 
-<h2>İzmir'de Robot Süpürge Tamiri</h2>
+<section class="content-box">
+    <h2>🤖 İzmir'de Robot Süpürge Tamiri</h2>
 
-<p>Robot süpürgeler günlük hayatımızı kolaylaştıran akıllı ev aletleridir. Ancak zamanla batarya, şarj sistemi, tekerlekler, fırçalar, sensörler ve elektronik devrelerde çeşitli arızalar meydana gelebilir.</p>
+    <p>
+    Robot süpürgeler ev temizliğini kolaylaştıran akıllı yardımcılarımızdır.
+    Ancak her elektronik cihaz gibi zamanla mekanik, elektronik veya yazılımsal
+    sorunlarla karşılaşabilirler.
+    </p>
 
-<p>Genel Tamirci olarak İzmir'de robot süpürgelerin arıza tespiti, bakım ve tamir işlemleriyle ilgileniyorum. Cihazın arızasına göre gerekli kontrolleri yaparak tamir imkânını değerlendiriyorum.</p>
-<img
-src="Robot-supurge-kullanırken-dikkat-edilmesi-gereken-konular.png"
-alt="İzmir robot süpürge tamiri ve bakım çalışması - Genel Tamirci"
-style="width:100%; max-width:750px; height:auto;"
->
-  
-<h2>Robot Süpürgelerde Sık Görülen Arızalar</h2>
+    <p>
+    Genel Tamirci olarak İzmir'de robot süpürgelerin arıza tespiti,
+    bakım ve tamir işlemleriyle ilgileniyorum. Cihazın durumuna göre
+    gerekli kontrolleri yaparak tamir imkânını değerlendiriyorum.
+    </p>
 
-<ul>
-<li>Robot süpürgenin şarj olmaması</li>
-<li>Bataryanın çabuk tükenmesi</li>
-<li>Şarj istasyonunu bulamaması</li>
-<li>Robotun çalışırken aniden durması</li>
-<li>Tekerlek ve hareket sistemi sorunları</li>
-<li>Fırça ve emiş sistemi problemleri</li>
-<li>Sensör ve haritalama sorunları</li>
-<li>Elektronik kart ve bağlantı problemleri</li>
-<li>Robot süpürgenin hiç açılmaması</li>
-</ul>
+    <img
+    class="main-photo"
+    src="Robot-supurge-kullanirken-dikkat-edilmesi-gereken-konular.png"
+    alt="İzmir robot süpürge tamiri ve bakımı hakkında bilgilendirici görsel - Genel Tamirci"
+    loading="lazy"
+    >
 
-<h2>Hangi Robot Süpürgeler Tamir Edilebilir?</h2>
+    <div class="photo-caption">
+    📸 Robot süpürge kullanımı, bakımı ve arıza tespiti – Genel Tamirci İzmir
+    </div>
+</section>
 
-<p>Robot süpürgelerde marka ve modele göre farklı elektronik ve mekanik sistemler kullanılmaktadır. Roborock, Xiaomi, Dreame ve diğer robot süpürge modellerinde arıza tespiti ve tamir imkânı cihazın durumuna göre değerlendirilir.</p>
+<section class="content-box">
+    <h2>🔍 Robot Süpürgelerde Sık Görülen Arızalar</h2>
 
-<h2>İzmir Robot Süpürge Bakımı</h2>
+    <p>
+    Robot süpürgeniz eskisi gibi çalışmıyor mu?
+    Karşılaşılabilecek bazı yaygın arızalar:
+    </p>
 
-<p>Düzenli bakım, robot süpürgenin performansını korumaya yardımcı olur. Fırçaların, tekerleklerin, filtrelerin, sensörlerin ve şarj bağlantılarının kontrol edilmesi önemlidir.</p>
+    <div class="grid">
 
-<h2>İzmir Hizmet Bölgeleri</h2>
+        <div class="item">
+            <span>🔋</span>
+            <h3>Batarya Sorunları</h3>
+            <p>Şarjın çabuk bitmesi, bataryanın şarj tutmaması.</p>
+        </div>
 
-<p>Konak, Üçkuyular, Fahrettin Altay, Balçova, Narlıdere, Güzelbahçe, Buca, Karabağlar, Gaziemir, Bornova, Karşıyaka ve Bayraklı başta olmak üzere İzmir'in farklı bölgelerinden tamir talepleri değerlendirilmektedir.</p>
+        <div class="item">
+            <span>⚡</span>
+            <h3>Şarj Problemleri</h3>
+            <p>Şarj olmama veya şarj istasyonunu bulamama.</p>
+        </div>
 
-<h2>Genel Tamirci İletişim ve Bilgi</h2>
+        <div class="item">
+            <span>⚙️</span>
+            <h3>Motor ve Tekerlek</h3>
+            <p>Hareket etmeme, tekerlek ve motor sorunları.</p>
+        </div>
 
-<p>Elektrikli küçük ev aletleri tamiri ve robot süpürge arıza tespiti hakkında bilgi almak için aşağıdaki bağlantıları ziyaret edebilirsiniz.</p>
+        <div class="item">
+            <span>🧹</span>
+            <h3>Fırça ve Emiş Sistemi</h3>
+            <p>Fırçaların dönmemesi ve emiş performansının düşmesi.</p>
+        </div>
 
-<p><a href="https://hayaletveuret2023.wixsite.com/geneltamirci/blog">Genel Tamirci Blog</a></p>
+        <div class="item">
+            <span>📡</span>
+            <h3>Sensör Sorunları</h3>
+            <p>Engel algılama, haritalama ve yön bulma problemleri.</p>
+        </div>
 
-<p><a href="https://youtube.com/@GenelTamirci">Genel Tamirci YouTube Kanalı</a></p>
+        <div class="item">
+            <span>🔌</span>
+            <h3>Elektronik Kart</h3>
+            <p>Güç, bağlantı ve elektronik devre arızaları.</p>
+        </div>
 
-<p><a href="https://instagram.com/geneltamirci">Genel Tamirci Instagram</a></p>
+        <div class="item">
+            <span>🚫</span>
+            <h3>Açılmama Sorunu</h3>
+            <p>Cihazın hiç açılmaması veya çalışırken kapanması.</p>
+        </div>
+
+        <div class="item">
+            <span>🧭</span>
+            <h3>Haritalama Sorunları</h3>
+            <p>Konum kaybı ve navigasyon problemleri.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="content-box">
+    <h2>🏷️ Hangi Robot Süpürge Markaları?</h2>
+
+    <p>
+    Robot süpürgelerde marka ve modele göre farklı elektronik ve
+    mekanik sistemler kullanılmaktadır. Tamir imkânı cihazın
+    modeline ve arızasına göre değerlendirilir.
+    </p>
+
+    <div class="brand-list">
+        <span>Roborock</span>
+        <span>Xiaomi</span>
+        <span>Dreame</span>
+        <span>Eufy</span>
+        <span>Viomi</span>
+        <span>Diğer Modeller</span>
+    </div>
+</section>
+
+<section class="content-box">
+    <h2>🧰 Robot Süpürge Bakımı Neden Önemli?</h2>
+
+    <p>
+    Düzenli bakım, robot süpürgenin performansını korumaya
+    ve bazı sorunların erken fark edilmesine yardımcı olur.
+    </p>
+
+    <div class="grid">
+
+        <div class="item">
+            <span>🧹</span>
+            <h3>Fırça Kontrolü</h3>
+            <p>Fırçalarda biriken saç ve tozların kontrolü.</p>
+        </div>
+
+        <div class="item">
+            <span>🌬️</span>
+            <h3>Filtre Kontrolü</h3>
+            <p>Filtrelerin temizliği ve durumunun incelenmesi.</p>
+        </div>
+
+        <div class="item">
+            <span>👁️</span>
+            <h3>Sensör Temizliği</h3>
+            <p>Sensör yüzeylerinin temiz ve düzgün olması.</p>
+        </div>
+
+        <div class="item">
+            <span>🔋</span>
+            <h3>Şarj Kontrolü</h3>
+            <p>Şarj temas noktalarının ve bağlantıların kontrolü.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="content-box">
+    <h2>📍 İzmir Robot Süpürge Tamiri Hizmet Bölgeleri</h2>
+
+    <div class="region">
+    İzmir'in farklı bölgelerinden robot süpürge tamir ve bakım
+    talepleri değerlendirilmektedir.
+
+    <p style="margin-top:12px;">
+    Konak, Üçkuyular, Fahrettin Altay, Balçova, Narlıdere,
+    Güzelbahçe, Yelki, Buca, Karabağlar, Gaziemir, Bornova,
+    Karşıyaka, Bayraklı, Göztepe, Güzelyalı, Alsancak,
+    İnciraltı ve çevre bölgeler.
+    </p>
+    </div>
+</section>
+
+<section class="content-box">
+    <h2>💡 Robot Süpürgeniz Arızalandığında...</h2>
+
+    <p>
+    Her arıza aynı nedenden kaynaklanmaz. Şarj sorunu gibi görünen
+    bir problem bataryadan, şarj istasyonundan veya elektronik
+    devreden kaynaklanabilir.
+    </p>
+
+    <div class="warning">
+    <strong>🔧 Genel Tamirci'den küçük bir hatırlatma:</strong>
+    <p style="margin-top:8px; margin-bottom:0;">
+    Robot süpürgenizi zorlayarak çalıştırmayın.
+    Arıza belirtilerini dikkate alın ve cihazın durumunu
+    kontrol ettirin. Doğru arıza tespiti, gereksiz parça
+    değişiminin önüne geçmeye yardımcı olur.
+    </p>
+    </div>
+</section>
+
+<section class="content-box contact">
+    <h2>📞 Genel Tamirci – İletişim ve Bilgi</h2>
+
+    <p>
+    İzmir küçük ev aletleri tamiri, robot süpürge bakım
+    ve arıza tespiti hakkında bilgi almak için
+    aşağıdaki bağlantılara göz atabilirsiniz.
+    </p>
+
+    <div class="social-links">
+
+        <a href="https://hayaletveuret2023.wixsite.com/geneltamirci/blog"
+        target="_blank" rel="noopener">
+        🌐 Genel Tamirci Blog
+        </a>
+
+        <a href="https://youtube.com/@GenelTamirci"
+        target="_blank" rel="noopener">
+        ▶️ YouTube Kanalı
+        </a>
+
+        <a href="https://instagram.com/geneltamirci"
+        target="_blank" rel="noopener">
+        📸 Instagram
+        </a>
+
+    </div>
+</section>
 
 </main>
 
 <footer>
-<p>Genel Tamirci | İzmir Küçük Ev Aletleri Tamiri ve Bakımı</p>
+    <p><strong>Genel Tamirci</strong></p>
+    <p>İzmir Küçük Ev Aletleri Tamiri ve Bakımı</p>
+    <p>🤖 Robot Süpürge Tamiri • Bakım • Arıza Tespiti</p>
+    <p>© 2026 Genel Tamirci – Tüm Hakları Saklıdır.</p>
 </footer>
 
 </body>
