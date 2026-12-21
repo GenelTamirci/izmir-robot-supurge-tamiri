@@ -103,3 +103,6 @@ Robot süpürgeniz “Benim de yılda bir bakım hakkım var!” diyorsa onu dah
 📍 İzmir / Üçkuyular – Fahrettin Altay – İstinyePark ve çevresi 🔧 Genel Tamirci 0532 450 04 75 📞 🔧 GENEL TAMİRCİ – İZMİR ROBOT SÜPÜRGE BAKIM & TAMİR 📍 İzmir / Üçkuyular – Fahrettin Altay – İstinyePark ve çevresi🤖 Robot süpürge bakım ve iç temizlik🧹 Robot süpürge derin temizlik🔧 Küçük elektrikli ev aletleri tamiri⚙️ Mekanik bakım ve kontrol👀 Sensör ve hareket sistemi kontrolü🔍 Arıza tespiti
 
 📞 Genel Tamirci: 0532 450 04 75 🔧 35 yıllık elektromekanik tecrübe🤖 Robot süpürge ve küçük elektrikli ev aletleri için bakım, kontrol ve tamir desteği. 📱 Robot süpürgenizin sorununu ve marka/modelini WhatsApp üzerinden iletebilirsiniz. 📲🙂 Genel Tamirci – Cihazınızı hemen çöpe göndermeden önce bir ustaya gösterin. Belki robotun emekliliği daha gelmemiştir! 😄🔧🤖
+
+https://hayaletveuret2023.wixsite.com/geneltamirci/blog
+
